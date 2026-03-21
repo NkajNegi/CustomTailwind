@@ -1,5 +1,6 @@
 A SMALL DEMO OR READ FROM LINE 35
 CLICK here :- https://nkajnegi.github.io/CustomTailwind/
+<img width="1919" height="1041" alt="image" src="https://github.com/user-attachments/assets/27112130-59dd-4c75-b21f-f126744670f5" />
 
 Achai-body
 for body tag makes background dark with cutting chai theme means the website does not has full width like mintlify it has a centered width
