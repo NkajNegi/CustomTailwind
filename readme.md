@@ -1,3 +1,6 @@
+A SMALL DEMO OR READ FROM LINE 35
+CLICK here :- https://nkajnegi.github.io/CustomTailwind/
+
 Achai-body
 for body tag makes background dark with cutting chai theme means the website does not has full width like mintlify it has a centered width
 
