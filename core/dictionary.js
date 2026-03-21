@@ -1,5 +1,11 @@
 
 export const chaiDictionary = {
+//   // Imagine having to write this without Regex...
+// const dictionary = {
+//     'chai-p-1': { padding: '1px' },
+//     'chai-p-2': { padding: '2px' },
+//     'chai-p-3': { padding: '3px' },}
+
   'Achai-body': { 
         backgroundColor: 'var(--bg-main)', 
         color: 'var(--text-main)', 

@@ -1,4 +1,5 @@
-
+// DYNAMIC PARSER
+import { runDynamicParser } from "./core/parser.js";
 // 1. Import all the modules
 import { chaiDictionary } from "./core/dictionary.js";
 import { injectChaiBaseStyles } from "./core/baseStyles.js";
@@ -28,8 +29,10 @@ function runChaiTailwind() {
       });
     }
   });
+
+  runDynamicParser();
   console.log("☕ ChaiTailwind Engine Loaded Successfully!");
 }
 
-// Start the engine
+// // Start the engine
 runChaiTailwind();
