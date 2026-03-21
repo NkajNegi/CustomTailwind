@@ -1,28 +1,26 @@
-
 const chaiDictionary = {
-
   "Achai-body": {
-    backgroundColor: "#121212", 
-    color: "#f5f5f5", 
-    maxWidth: "1200px", 
-    margin: "0 auto", 
+    backgroundColor: "#121212",
+    color: "#f5f5f5",
+    maxWidth: "1200px",
+    margin: "0 auto",
     minHeight: "100vh",
     fontFamily: "system-ui, sans-serif",
   },
-  'Achai-card': { 
-        backgroundColor: '#2d2d2d',
-        padding: '1.5rem',
-        borderRadius: '12px',
-        boxShadow: '0 4px 6px rgba(0,0,0,0.3)',
-        width: '320px',
-        maxWidth: '100%',
-        display: 'inline-block',
-        margin: '1rem',
-        verticalAlign: 'top',
-        boxSizing: 'border-box',
-        transition: 'all 0.3s ease',
-        border: '1px solid transparent'
-    },
+  "Achai-card": {
+    backgroundColor: "#2d2d2d",
+    padding: "1.5rem",
+    borderRadius: "12px",
+    boxShadow: "0 4px 6px rgba(0,0,0,0.3)",
+    width: "320px",
+    maxWidth: "100%",
+    display: "inline-block",
+    margin: "1rem",
+    verticalAlign: "top",
+    boxSizing: "border-box",
+    transition: "all 0.3s ease",
+    border: "1px solid transparent",
+  },
   "Achai-form": {
     backgroundColor: "#1e1e1e",
     border: "1px solid #D4AF37",
@@ -66,9 +64,7 @@ const chaiDictionary = {
 };
 
 function injectChaiBaseStyles() {
-
   const styleElement = document.createElement("style");
-
 
   styleElement.innerHTML = `
         /* Hover & Click for the Button */
@@ -106,12 +102,10 @@ function injectChaiBaseStyles() {
         }
     `;
 
-
   document.head.appendChild(styleElement);
 
   console.log(" Chai base styles injected!");
 }
-
 
 function runChaiTailwind() {
   injectChaiBaseStyles();
@@ -119,15 +113,11 @@ function runChaiTailwind() {
   const allElements = document.querySelectorAll("*");
 
   allElements.forEach((element) => {
-
     if (element.className) {
       const classes = element.className.split(" ");
 
-
       classes.forEach((className) => {
-  
         if (chaiDictionary[className]) {
-
           const stylesToApply = chaiDictionary[className];
 
           for (let cssProperty in stylesToApply) {
@@ -139,6 +129,5 @@ function runChaiTailwind() {
   });
   console.log("🍵 ChaiTailwind engine finished running!");
 }
-
 
 runChaiTailwind();

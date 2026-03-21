@@ -1,5 +1,3 @@
-
-
 export function runDynamicParser() {
   // Selects absolutely every HTML tag on the page and stores them in a NodeList
   const allElements = document.querySelectorAll("*");

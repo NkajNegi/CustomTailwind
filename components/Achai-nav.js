@@ -1,9 +1,6 @@
-
-
 export function buildAchaiNav() {
-    
-    const navStyles = document.createElement('style');
-    navStyles.innerHTML = `
+  const navStyles = document.createElement("style");
+  navStyles.innerHTML = `
         .Achai-nav {
             position: sticky; top: 0; z-index: 1000; width: 100%;
             background-color: color-mix(in srgb, var(--bg-main) 35%, transparent);
@@ -77,60 +74,48 @@ export function buildAchaiNav() {
             .Achai-hamburger { display: flex; }
         }
     `;
-    document.head.appendChild(navStyles);
+  document.head.appendChild(navStyles);
 
-    
-    document.querySelectorAll('.Achai-nav').forEach(navContainer => {
-        
-        if (navContainer.querySelector('.Achai-nav-content')) return;
+  document.querySelectorAll(".Achai-nav").forEach((navContainer) => {
+    if (navContainer.querySelector(".Achai-nav-content")) return;
 
-        
-        const userElements = Array.from(navContainer.children);
-        if (userElements.length === 0) return; 
+    const userElements = Array.from(navContainer.children);
+    if (userElements.length === 0) return;
 
-        
-        const userLogo = userElements[0];
-        const userLinks = userElements.slice(1);
+    const userLogo = userElements[0];
+    const userLinks = userElements.slice(1);
 
-        
-        navContainer.innerHTML = '';
+    navContainer.innerHTML = "";
 
-        
-        const contentWrapper = document.createElement('div');
-        contentWrapper.className = 'Achai-nav-content';
+    const contentWrapper = document.createElement("div");
+    contentWrapper.className = "Achai-nav-content";
 
-        
-        userLogo.classList.add('Achai-nav-logo'); 
-        contentWrapper.appendChild(userLogo);
+    userLogo.classList.add("Achai-nav-logo");
+    contentWrapper.appendChild(userLogo);
 
-        
-        const desktopLinks = document.createElement('div');
-        desktopLinks.className = 'Achai-nav-links';
-        userLinks.forEach(link => {
-            desktopLinks.appendChild(link.cloneNode(true)); 
-        });
-        contentWrapper.appendChild(desktopLinks);
-
-        
-        const hamburger = document.createElement('button');
-        hamburger.className = 'Achai-hamburger';
-        hamburger.innerHTML = '<span></span><span></span><span></span>';
-        contentWrapper.appendChild(hamburger);
-
-        
-        navContainer.appendChild(contentWrapper);
-
-        
-        const mobileMenu = document.createElement('div');
-        mobileMenu.className = 'Achai-mobile-menu';
-        userLinks.forEach(link => {
-            mobileMenu.appendChild(link.cloneNode(true)); 
-        });
-        navContainer.appendChild(mobileMenu);
-
-        
-        hamburger.addEventListener('click', () => {
-            mobileMenu.classList.toggle('is-open');
-        });
+    const desktopLinks = document.createElement("div");
+    desktopLinks.className = "Achai-nav-links";
+    userLinks.forEach((link) => {
+      desktopLinks.appendChild(link.cloneNode(true));
     });
+    contentWrapper.appendChild(desktopLinks);
+
+    const hamburger = document.createElement("button");
+    hamburger.className = "Achai-hamburger";
+    hamburger.innerHTML = "<span></span><span></span><span></span>";
+    contentWrapper.appendChild(hamburger);
+
+    navContainer.appendChild(contentWrapper);
+
+    const mobileMenu = document.createElement("div");
+    mobileMenu.className = "Achai-mobile-menu";
+    userLinks.forEach((link) => {
+      mobileMenu.appendChild(link.cloneNode(true));
+    });
+    navContainer.appendChild(mobileMenu);
+
+    hamburger.addEventListener("click", () => {
+      mobileMenu.classList.toggle("is-open");
+    });
+  });
 }

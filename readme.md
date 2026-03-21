@@ -194,4 +194,4 @@ Control the rounding and outlines of your elements.
 
 ---
 
-This documentation provides a comprehensive overview of your JIT compiler's capabilities. Would you like to create a similarly clean README section to document your pre-built components (like `Achai-card`, `Achai-nav`, and the animations) so your GitHub repository is 100% complete?
+GitHub repository is 100% ?

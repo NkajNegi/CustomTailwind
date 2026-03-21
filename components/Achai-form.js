@@ -1,9 +1,6 @@
-// components/Achai-form.js
-
 export function buildAchaiForms() {
-    
-    const formStyles = document.createElement('style');
-    formStyles.innerHTML = `
+  const formStyles = document.createElement("style");
+  formStyles.innerHTML = `
         /* The Main Form Container */
         .Achai-form {
             background-color: #1e1e1e;
@@ -66,13 +63,12 @@ export function buildAchaiForms() {
         .Achai-form::-webkit-scrollbar-track { background: #1e1e1e; border-radius: 8px; }
         .Achai-form::-webkit-scrollbar-thumb { background: #D4AF37; border-radius: 8px; }
     `;
-    document.head.appendChild(formStyles);
+  document.head.appendChild(formStyles);
 
-    
-    document.querySelectorAll('.Achai-form').forEach(formContainer => {
-        if (formContainer.children.length === 0) {
-            // Your clean HTML structure remains the same
-            formContainer.innerHTML = `
+  document.querySelectorAll(".Achai-form").forEach((formContainer) => {
+    if (formContainer.children.length === 0) {
+      // Your clean HTML structure remains the same
+      formContainer.innerHTML = `
                 <h2>Join Chai</h2>
                 
                 <label>First Name *</label>
@@ -92,6 +88,6 @@ export function buildAchaiForms() {
                 
                 <button type="button" class="Achai-btn" style="margin-top: 10px;">Submit</button>
             `;
-        }
-    });
+    }
+  });
 }
